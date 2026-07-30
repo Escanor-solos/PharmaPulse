@@ -1,0 +1,6 @@
+check_name,issue_count,details
+NULL_CUSTOMER_NAME,10,Activity records missing a customer_name
+DUPLICATE_ACTIVITY,32,"Duplicate visits logged for the same rep, date, customer, and product"
+ORPHAN_SALES_REP,3,Sales records referencing a rep_id that does not exist in reps table
+ORPHAN_ACTIVITY_REP,2,Activity records referencing a rep_id that does not exist in reps table
+MISSING_TARGET,3,Sales records for a month that has no defined target for the rep
